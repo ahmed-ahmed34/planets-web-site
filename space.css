@@ -1,0 +1,101 @@
+img {
+ height: auto;
+ width: auto;
+     border-radius: 40px;
+    
+
+
+}
+body{
+    background-color:black;
+
+  font-family: Arial, sans-serif;
+
+  text-decoration-color: white;
+}
+
+pre{
+    color: white;
+        font-size: large;
+   
+}
+div{
+    overflow:hidden ;
+    background-color: red;
+    position: fixed;
+  top: 0;
+     width:100%;
+
+}
+div a{
+    float:right;
+    display:block;
+    color:rgb(48, 49, 85) ;
+    text-align: center;
+    padding: 14px 95px;
+text-decoration: none;
+font-size: 17px;
+
+}
+nav a:hover{
+   color:blue; 
+}
+
+.r1{
+    height: 60%;
+    width: 60%;
+}
+.r2{
+    width: 500px;
+    height: 350px;
+}
+h1{
+    color: white;
+}
+h2{
+    color: white;
+}
+h3{
+    color: white;
+}
+h4{
+    color: white;
+}
+@import url(https://fonts.googleapis.com/earlyaccess/amiri.css);
+  /* font-family: 'Amiri', serif; */
+  
+  @import url(https://fonts.googleapis.com/earlyaccess/droidarabicnaskh.css);
+  /*font-family: 'Droid Arabic Naskh', serif;*/
+  
+  @import url(https://fonts.googleapis.com/earlyaccess/lateef.css);
+  /* font-family: 'Lateef', serif; */
+  
+  @import url(https://fonts.googleapis.com/earlyaccess/scheherazade.css);
+  /*font-family: 'Scheherazade', serif;*/
+  
+  @import url(https://fonts.googleapis.com/earlyaccess/thabit.css);
+  /* font-family: 'Thabit', serif; */
+
+  
+  .space1{
+    width:50%;
+    height:50%;
+
+  }
+  
+
+  .bodycss {
+    background: rgba(100,100,50,0.5);
+    height: 65px;
+    width: 200px;
+    -moz-border-radius-bottomleft: 20px;
+    border-bottom-left-radius: 20px;
+   -moz-border-radius-topleft: 20px;
+    border-top-left-radius: 20px;
+    
+    text-align: Center;
+    line-height:50px;
+    font-size:30px;
+    color: wheat;
+
+  }
